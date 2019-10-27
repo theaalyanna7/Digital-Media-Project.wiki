@@ -5,5 +5,4 @@
 **Project Development**
 
 * [Week 3](https://github.com/theaalyanna7/Digital-Media-Project/wiki/Week-3)
-
 * [Week 4](https://github.com/theaalyanna7/Digital-Media-Project/wiki/Week-4)
