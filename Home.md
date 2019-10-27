@@ -1,5 +1,1 @@
-Welcome to the Digital-Media-Project wiki!
-gacvsghhjsdjhds
-Hello!
-
-gfdubos
+This Wiki is for the Digital Media group project for our website and interactive animation. 
