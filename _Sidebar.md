@@ -1,3 +1,7 @@
 **Wiki**
 
 * [Home](https://github.com/theaalyanna7/Digital-Media-Project/wiki)
+
+**Project Development**
+
+* [Week 3](https://github.com/theaalyanna7/Digital-Media-Project/wiki/Week-3)
