@@ -1,6 +1,6 @@
 # Development
 
-![](file:///C:/Users/alyan/OneDrive/Pictures/week%203%201.PNG)
+file:///C:/Users/alyan/OneDrive/Pictures/week%203%201.PNG
 
 
 
