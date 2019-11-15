@@ -4,6 +4,6 @@
 
 **Project Development**
 
-* [Artefact concept and vision]
+* [Artefact concept and vision](https://github.com/theaalyanna7/Digital-Media-Project/wiki/Week-3)
 * [Week 4](https://github.com/theaalyanna7/Digital-Media-Project/wiki/Week-4)
 * [Week 5](https://github.com/theaalyanna7/Digital-Media-Project/wiki/Week-5)
