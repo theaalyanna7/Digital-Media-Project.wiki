@@ -6,4 +6,4 @@
 
 * [Artefact concept and vision](https://github.com/theaalyanna7/Digital-Media-Project/wiki/Artefact-concept-and-vision)
 * [Artefact Requirements](https://github.com/theaalyanna7/Digital-Media-Project/wiki/Artefact-Requirements)
-* [Week 5](https://github.com/theaalyanna7/Digital-Media-Project/wiki/Week-5)
+* [Week 5](https://github.com/theaalyanna7/Digital-Media-Project/wiki/Project-plan)
