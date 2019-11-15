@@ -7,3 +7,4 @@
 * [Artefact concept and vision](https://github.com/theaalyanna7/Digital-Media-Project/wiki/Artefact-concept-and-vision)
 * [Artefact Requirements](https://github.com/theaalyanna7/Digital-Media-Project/wiki/Artefact-Requirements)
 * [Project plan](https://github.com/theaalyanna7/Digital-Media-Project/wiki/Project-plan)
+* [Prototype designs and evaluation](https://github.com/theaalyanna7/Digital-Media-Project/wiki/Prototype-designs-and-evaluation)
