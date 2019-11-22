@@ -8,6 +8,8 @@ In this section will be about the ideas for the animation most importantly the s
 
 ![Lab notes ](https://66.media.tumblr.com/b64ab45c824bcf511cd59d1dd5e7555f/abc8aeef603488f8-83/s1280x1920/73465493ecdc9866eb695550c514d56fd49d4ecf.jpg)
 
+
+
 ## What we did during labs
 
 For this week we have made our own personal accounts for Teamweek and Trello accounts for our project management and gantt chart. 
