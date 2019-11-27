@@ -1,4 +1,13 @@
-**Project Management**
+## Project Management
+
+**Roles**
+Andreia Mesquita - Designer
+Thea Macalinao - Designer
+Danny O'Dwyer - Artist
+Pinaki Saha - Artist
+James Nightingale -  Engineer 
+
+# Interactive Animation Structure 
 
 The following figure is a neat representation of the structure of the interactive animation. All members of the group had contributed to this step with ideas following the storyline previously written on the first lectures.<br>
 The main concern about the structured was to make the audience experience the most of it without repeating scenes. Therefore, the group decided that in that sense it would be ideal to the player to experience at least two different scenes before the cliff-hanger with the intent of getting in touch with what the movie is about.
