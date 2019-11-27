@@ -23,3 +23,15 @@ Notes by Thea Macalinao
 ## 3. Mockups and how it works
 
 ## 4. Additional notes, sketches
+
+![](https://trello-attachments.s3.amazonaws.com/5da04702750b382e2b2209ff/5da04703770122022ade1929/f3748c176ec730e5bda274d49cd23957/Character_Reference_Front.jpg)
+Art by Danny
+
+![](https://trello-attachments.s3.amazonaws.com/5da04702750b382e2b2209ff/5da04703770122022ade1929/2bab2e59ccd012cc04a9a149d4a2b289/Character_Reference_SideLeft.jpg)
+Art by Danny
+
+![](https://i.imgur.com/Oy7Snhg.jpg)
+Art by Danny
+
+
+
