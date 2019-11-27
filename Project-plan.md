@@ -1,11 +1,12 @@
 ## Project Management
 
 **Roles**
-Andreia Mesquita - Designer
-Thea Macalinao - Designer
-Danny O'Dwyer - Artist
-Pinaki Saha - Artist
-James Nightingale -  Engineer 
+
+* Andreia Mesquita - Designer
+* Thea Macalinao - Designer
+* Danny O'Dwyer - Artist
+* Pinaki Saha - Artist
+* James Nightingale -  Engineer 
 
 # Interactive Animation Structure 
 
@@ -15,10 +16,7 @@ The main concern about the structured was to make the audience experience the mo
 ![](https://trello-attachments.s3.amazonaws.com/5dd7c897f23a198ed3b1c9b7/693x633/672313108f29410a390d2735549912b7/Decision_Tree.PNG.png)
 Diagram done by James Nightingale
 
+## Gantt Chart - Term 1
 
 
-
-
-
-## What we did during the lab 
-***
+## Gantt Chart - Term 2
