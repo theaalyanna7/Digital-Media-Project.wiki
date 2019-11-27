@@ -1,4 +1,4 @@
-Teamworking and Minutes
+**Teamworking and Minutes**
 
 On the following figure it is shown who attended to each lecture and what was done on that day.
 
