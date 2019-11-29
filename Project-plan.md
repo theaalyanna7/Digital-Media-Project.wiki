@@ -17,6 +17,6 @@ The main concern about the structured was to make the audience experience the mo
 Diagram done by James Nightingale
 
 ## Gantt Chart - Term 1
-![]
+![](https://trello-attachments.s3.amazonaws.com/5de1107a7fd1b24d7fdab578/1200x576/37887fa2b1ac35b7dc69034401e328d4/gnatt_chart_term_1.JPG.jpg)
 
 ## Gantt Chart - Term 2
