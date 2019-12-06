@@ -53,7 +53,7 @@ By Pinaki Saha
 ## 5. Interactive Game Narrative Prototype
 
 ![](https://trello-attachments.s3.amazonaws.com/5da04702750b382e2b2209ff/5dd7df096fe18b10b2fdb54b/b4614f8ff074b982a12d6be2c0d8f507/PIC1.jpg)
-By Pinaki Saha
+By Pinaki Saha, showing how the right and left choices will be displayed
 
 ## 6. Website Prototype
 
