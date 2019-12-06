@@ -17,3 +17,15 @@ Art by Danny
 Art by Danny
 
 ## 3. Mockups and how it works
+
+![](https://scontent-lht6-1.xx.fbcdn.net/v/t1.15752-9/s2048x2048/73381359_581401582609896_4768820184385323008_n.png?_nc_cat=109&_nc_ohc=SYUBmFd2TgIAQlK4fXKSZdLSQfT3WiUUOAc9SkLu1JG0Y4Fzcjd3r0vhg&_nc_ht=scontent-lht6-1.xx&oh=8b082a11f50bdc165c6fc6928139ff43&oe=5E6AD501)
+Mockups by James
+
+![](https://scontent-lht6-1.xx.fbcdn.net/v/t1.15752-9/s2048x2048/79160213_830547597383263_4350944360683012096_n.png?_nc_cat=111&_nc_ohc=Tm5xvdJX_loAQk_lef_Nc-VpYj--i_AabTxKrxcqvo_Z1BYCQO4YeJ8Xg&_nc_ht=scontent-lht6-1.xx&oh=d2b65c41475d3b98a830a729dfd3d7e3&oe=5E412FE8)
+Mockups by James
+
+![](https://scontent-lht6-1.xx.fbcdn.net/v/t1.15752-9/s2048x2048/79406514_773905733083316_2456674542592983040_n.png?_nc_cat=110&_nc_ohc=_mAaSu30qUoAQm1N0xsfACWpehytBRPFaB3kOfyMK485j1uKPyQQlsJRA&_nc_ht=scontent-lht6-1.xx&oh=fd7e9cbb972254673d6519a18242d601&oe=5E6FF2A0)
+Mockups by James
+
+
+## 4. 3D Modelling
