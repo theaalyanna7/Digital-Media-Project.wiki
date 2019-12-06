@@ -16,7 +16,7 @@ Art by Danny
 ![](https://i.imgur.com/Oy7Snhg.jpg)
 Art by Danny
 
-## 3. Mockups and how it works
+## 3. Website Mockups
 
 ![](https://scontent-lht6-1.xx.fbcdn.net/v/t1.15752-9/s2048x2048/73381359_581401582609896_4768820184385323008_n.png?_nc_cat=109&_nc_ohc=SYUBmFd2TgIAQlK4fXKSZdLSQfT3WiUUOAc9SkLu1JG0Y4Fzcjd3r0vhg&_nc_ht=scontent-lht6-1.xx&oh=8b082a11f50bdc165c6fc6928139ff43&oe=5E6AD501)
 Mockups by James
