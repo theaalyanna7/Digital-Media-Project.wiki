@@ -22,3 +22,5 @@ Diagram done by James Nightingale
 The image above the the gantt chart for for the group for term 1. 
 
 ## Gantt Chart - Term 2
+
+![](https://trello.com/c/PBcPcCrj/30-term-2-production-gantt-chartjpg)
