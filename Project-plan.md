@@ -24,3 +24,5 @@ The image above the the gantt chart for for the group for term 1.
 ## Gantt Chart - Term 2
 
 ![](https://trello-attachments.s3.amazonaws.com/5da04702750b382e2b2209ff/5dea4fb9599ed179c91728a7/44826f43e20c66c70c24f73d40f7e895/Term_2_-_Production_Gantt_Chart.JPG)
+
+Image above is the Gantt chart for Term 2 Production.
