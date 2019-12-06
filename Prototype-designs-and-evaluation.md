@@ -5,6 +5,9 @@ prototype designs and evaluation
 ![](https://scontent-lht6-1.xx.fbcdn.net/v/t1.15752-9/79175659_282840215948195_7212776577195573248_n.png?_nc_cat=103&_nc_ohc=W3o2RMcuzIwAQk4236JFXluOKsWJO3Qgu5bHDHqVbrJiLuUOCxnqKSt2g&_nc_ht=scontent-lht6-1.xx&oh=a9a2cc9ded6cdd40637457d9d077dda2&oe=5E49470B)
 Bad Choices Storyboard by Thea Macalinao
 
+![](https://scontent-lht6-1.xx.fbcdn.net/v/t1.15752-9/p1080x2048/78461670_482448512392062_6505012906512351232_n.jpg?_nc_cat=105&_nc_ohc=XUk_d8YayLsAQm13ekBWKxlgPk_20bxu23QpQcrbw9YOY4zvITk6lqj4Q&_nc_ht=scontent-lht6-1.xx&oh=ddeffddc2e8b2a00304c4e0ba652dcb0&oe=5E7BD7E1)
+Good Choices Storyboard by Andreia Mesquita
+
 ## 2. Additional notes, sketches
 
 ![](https://trello-attachments.s3.amazonaws.com/5da04702750b382e2b2209ff/5da04703770122022ade1929/f3748c176ec730e5bda274d49cd23957/Character_Reference_Front.jpg)
