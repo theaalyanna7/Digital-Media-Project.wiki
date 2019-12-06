@@ -29,3 +29,12 @@ Mockups by James
 
 
 ## 4. 3D Modelling
+
+![](https://trello-attachments.s3.amazonaws.com/5dd7df096fe18b10b2fdb54b/1105x624/0ea626c499f547a0387cd9a1d68e85d4/PIC4.jpg)
+By Pinaki Saha
+
+![](https://trello-attachments.s3.amazonaws.com/5dd7df096fe18b10b2fdb54b/1074x630/3e161db221883f039bd98c09b0b96f58/PIC3.jpg)
+By Pinaki Saha
+
+![](https://trello-attachments.s3.amazonaws.com/5dd7df096fe18b10b2fdb54b/1131x624/96ab95f7e56138e4d6a1930ce92a1456/PIC2.jpg)
+By Pinaki Saha 
