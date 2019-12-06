@@ -1,5 +1,11 @@
 prototype designs and evaluation
 
+The animation will be created with a good/bad choice concept, right being related to good choices and left the bad choices. This concept was created due to the character personality. Karma is seen as a kind and honest person during the day and bad and fearless during the night time when is being possessed by the ancient curse. It was important to create this concept in order to communicate to the audience the duality of the character and the animation although the animation ends in the same cliff-hanger.
+Therefore, it was created two different storyboards. One for the bad choices and one for the good choices.  
+
+Left Choice = Bad Choice
+Right Choice = Good Choice
+
 ## 1. Animation Storyboard 
 
 ![](https://scontent-lht6-1.xx.fbcdn.net/v/t1.15752-9/79175659_282840215948195_7212776577195573248_n.png?_nc_cat=103&_nc_ohc=W3o2RMcuzIwAQk4236JFXluOKsWJO3Qgu5bHDHqVbrJiLuUOCxnqKSt2g&_nc_ht=scontent-lht6-1.xx&oh=a9a2cc9ded6cdd40637457d9d077dda2&oe=5E49470B)
