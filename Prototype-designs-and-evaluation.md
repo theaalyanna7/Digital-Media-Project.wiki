@@ -9,6 +9,9 @@ Bad Choices Storyboard by Thea Macalinao
 
 ## 2. Additional notes, sketches
 
+![](https://scontent-lht6-1.xx.fbcdn.net/v/t1.15752-9/p1080x2048/79821650_547028485854557_7019280380591079424_n.png?_nc_cat=101&_nc_ohc=xnaSuCps0KkAQnda833ybWKFnEBkc4HZO0dyK9nmPgLdiKUKfDCiLMMzg&_nc_ht=scontent-lht6-1.xx&oh=861d1e299298cfc13b175e115fb2f733&oe=5E82FF26)
+Character characteristics by Andreia Mesquita
+
 ![](https://trello-attachments.s3.amazonaws.com/5da04702750b382e2b2209ff/5da04703770122022ade1929/f3748c176ec730e5bda274d49cd23957/Character_Reference_Front.jpg)
 Art by Danny
 
