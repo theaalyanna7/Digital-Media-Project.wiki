@@ -18,5 +18,3 @@ _Previous research by: Thea Macalinao_
 ![](https://scontent-lht6-1.xx.fbcdn.net/v/t1.15752-9/78249888_795050520956210_2457012844281987072_n.png?_nc_cat=104&_nc_ohc=Dj13kmqrNpQAQmyraSxzPSn5hCpoj6SCbgc46QpYToU1edpY0cIfVzTyw&_nc_ht=scontent-lht6-1.xx&oh=6e4dc065666a260049cf7adf339df782&oe=5E7CF64B)
 Notes by Thea Macalinao
 
-## 2. Vision and Motivation
-
