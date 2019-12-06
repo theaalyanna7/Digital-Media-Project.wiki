@@ -20,6 +20,3 @@ Notes by Thea Macalinao
 
 ## 2. Vision and Motivation
 
-## 3. Mockups and how it works
-
-
