@@ -15,3 +15,5 @@ Art by Danny
 
 ![](https://i.imgur.com/Oy7Snhg.jpg)
 Art by Danny
+
+## 3. Mockups and how it works
