@@ -7,7 +7,7 @@ Tasks set for the Sprint (Sprint Backlog):
 * Building (add textures) Pinaki
 * Character (add textures) Danny
 * Website (add information for screenings and contact) James
-* Side characters (adobe fuse) Thea and Andreia
+* Side characters (Adobe Fuse) Thea and Andreia
 
 
 1. Andreia (Children, women with the child, random characters)
