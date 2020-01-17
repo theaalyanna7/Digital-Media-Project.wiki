@@ -9,6 +9,10 @@ Tasks set for the Sprint (Sprint Backlog):
 * Website (add information for screenings and contact) James
 * Side characters (adobe fuse) Thea and Andreia
 
+
+1. Andreia (children, women with the child, random people)
+2. Thea (murderer, man that steals from the shop, random people)
+
 Sprint Review - Report on what has been done and how: 
 
 
