@@ -10,8 +10,8 @@ Tasks set for the Sprint (Sprint Backlog):
 * Side characters (adobe fuse) Thea and Andreia
 
 
-_1. Andreia (children, women with the child, random people)__
-_2. Thea (murderer, man that steals from the shop, random people)__
+1. Andreia (children, women with the child, random people)__
+2. Thea (murderer, man that steals from the shop, random people)__
 
 Sprint Review - Report on what has been done and how: 
 
