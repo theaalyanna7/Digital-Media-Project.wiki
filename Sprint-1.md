@@ -15,7 +15,7 @@ Tasks set for the Sprint (Sprint Backlog):
 
 Sprint Review - Report on what has been done and how: 
 
-         **For Sprint review 1 the following has been done:** 
+         For Sprint review 1 the following has been done:
 
 -	The main character had been textured (Maya) 
 -	The Unity game file has been embedded onto the website 
