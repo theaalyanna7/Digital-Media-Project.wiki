@@ -16,7 +16,7 @@ Dates: 31/01/2020 Scrum Master: Danny
 •	Andreia – Create at least one scene.
 
 
-**Sprint Review - Report on what has been done and how: **
+***Sprint Review - Report on what has been done and how: ***
 
 Pinaki – Was able to complete modelling a market and has textures! Looks good too. Well done!
 
