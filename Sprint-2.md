@@ -1,4 +1,4 @@
-**Sprint 2 **
+Sprint 2
 
 Dates: 31/01/2020 
 Scrum Master: Danny 
