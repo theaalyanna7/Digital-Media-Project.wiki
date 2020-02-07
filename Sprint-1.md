@@ -1,8 +1,10 @@
-Sprint: 1
+# Sprint: 1
 
 Dates: 17/01/2020 – 24/01/2020
+
 Scrum Master: Thea Alyanna Macalinao
-Tasks set for the Sprint (Sprint Backlog):
+
+## Tasks set for the Sprint (Sprint Backlog):
 
 * Building (add textures) Pinaki
 * Character (add textures) Danny
@@ -13,7 +15,7 @@ Tasks set for the Sprint (Sprint Backlog):
 1. Andreia (Children, women with the child, random characters)
 2. Thea (Murderer, man that steals from the shop, random characters)
 
-Sprint Review - Report on what has been done and how: 
+## Sprint Review - Report on what has been done and how: 
 
 -	The main character had been textured (Maya) 
 -	The Unity game file has been embedded onto the website 
