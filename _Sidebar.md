@@ -1,7 +1,7 @@
 **Wiki**
 
 * [Home](https://github.com/theaalyanna7/Digital-Media-Project/wiki)
-
+* [Karma Beta]
 **Project Development**
 
 * [Artefact concept and vision](https://github.com/theaalyanna7/Digital-Media-Project/wiki/Artefact-concept-and-vision)
@@ -10,3 +10,4 @@
 * [Prototype designs and evaluation](https://github.com/theaalyanna7/Digital-Media-Project/wiki/Prototype-designs-and-evaluation)
 * [Teamworking and Minutes](https://github.com/theaalyanna7/Digital-Media-Project/wiki/Teamworking-and-Minutes)
 * [Sprint 1](https://github.com/theaalyanna7/Digital-Media-Project/wiki/Sprint-1)
+* [Sprint 2] 
