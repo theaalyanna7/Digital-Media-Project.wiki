@@ -11,4 +11,4 @@
 * [Prototype designs and evaluation](https://github.com/theaalyanna7/Digital-Media-Project/wiki/Prototype-designs-and-evaluation)
 * [Teamworking and Minutes](https://github.com/theaalyanna7/Digital-Media-Project/wiki/Teamworking-and-Minutes)
 * [Sprint 1](https://github.com/theaalyanna7/Digital-Media-Project/wiki/Sprint-1)
-* [Sprint 2] 
+* [Sprint 2](https://github.com/theaalyanna7/Digital-Media-Project/wiki/Sprint-2)
