@@ -8,7 +8,7 @@ Therefore, it was created two different storyboards. One for the bad choices and
 
 ## 1. Animation Storyboard 
 
-![](https://trello-attachments.s3.amazonaws.com/5e692c120b3bfc058fc6ce8f/889x500/aec7736c6eb6732f17bec1b8c36cc297/image.pngB)
+![](https://trello-attachments.s3.amazonaws.com/5e692c120b3bfc058fc6ce8f/889x500/aec7736c6eb6732f17bec1b8c36cc297/image.png)
 Bad Choices Storyboard by Thea Macalinao
 
 ![](https://scontent-lht6-1.xx.fbcdn.net/v/t1.15752-9/p1080x2048/78461670_482448512392062_6505012906512351232_n.jpg?_nc_cat=105&_nc_ohc=XUk_d8YayLsAQm13ekBWKxlgPk_20bxu23QpQcrbw9YOY4zvITk6lqj4Q&_nc_ht=scontent-lht6-1.xx&oh=ddeffddc2e8b2a00304c4e0ba652dcb0&oe=5E7BD7E1) Good Choices Storyboard by Andreia Mesquita
